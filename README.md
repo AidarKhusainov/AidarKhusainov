@@ -26,5 +26,6 @@
 ## Selected projects
 
 - **[ReqRun](https://github.com/AidarKhusainov/req-run)** — Run `.http` requests directly in JetBrains IDEs. Written in Kotlin.
+- **[Take the Baton](https://github.com/AidarKhusainov/take-the-baton)** — A workflow for coding agents to take tasks from investigation to a pull request and resume work across chats.
 - **[Podlaz](https://github.com/AidarKhusainov/podlaz)** — Linux VPN client with DNS recovery and emergency rollback. Written in Go.
 - **[Tanks for the Cover](https://github.com/AidarKhusainov/tanks-for-the-cover)** — Browser tank-defense game with a built-in map editor.
